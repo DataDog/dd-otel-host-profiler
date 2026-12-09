@@ -19,7 +19,7 @@ variables:
 .base_trigger_images:
   stage: deploy
   trigger:
-    project: DataDog/images
+    project: ddoghq/images
     branch: $IMAGES_DOWNSTREAM_BRANCH
     strategy: depend
   variables:
